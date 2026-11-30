@@ -29,8 +29,8 @@ INTERFACE(DBus)
 
 namespace PolicyKit1
 {
-enum class CheckAuthorizationFlags : std::uint32_t  // NOLINT(performance-enum-size) using uint32_t for compatibility with polkit d-bus
-                                                    // interface
+// NOLINTNEXTLINE(performance-enum-size) using uint32_t for compatibility with polkit d-bus interface
+enum class CheckAuthorizationFlags : std::uint32_t
 {
     None = 0x00000000,                 ///< No flags set.
     AllowUserInteraction = 0x00000001  ///< Can obtain the authorization through authentication via authentication agent

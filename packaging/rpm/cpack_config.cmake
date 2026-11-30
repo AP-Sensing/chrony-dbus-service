@@ -1,6 +1,9 @@
 cmake_minimum_required(VERSION 3.22)
 
-# CPack RPM configuration. To extract the resulting RPM run: rpm2cpio <rpm_name>.src.rpm | cpio -idmv
+# ~~~
+# CPack RPM configuration.
+# To extract the resulting RPM run: rpm2cpio <rpm_name>.src.rpm | cpio -idmv
+# ~~~
 
 set(COMPONENT_NAME "${PROJECT_NAME}")
 string(TOUPPER "${COMPONENT_NAME}" COMPONENT_NAME_UPPER)

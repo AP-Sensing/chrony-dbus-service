@@ -1,7 +1,9 @@
-# Source: https://github.com/Kitware/CMake/blob/master/Modules/GoogleTest.cmake To ensure we have the latest (fixed)
-# version of this file.
+# ~~~
+# Source: https://github.com/Kitware/CMake/blob/master/Modules/GoogleTest.cmake
+# To ensure we have the latest (fixed) version of this file.
+# ~~~
 
-# Distributed under the OSI-approved BSD 3-Clause License.  See accompanying file Copyright.txt or
+# Distributed under the OSI-approved BSD 3-Clause License. See accompanying file Copyright.txt or
 # https://cmake.org/licensing for details.
 
 #[=======================================================================[.rst:

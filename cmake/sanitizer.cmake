@@ -1,7 +1,9 @@
 cmake_minimum_required(VERSION 3.22)
 
-# File from: https://github.com/libcpr/cpr/blob/1.10.0/cmake/sanitizer.cmake License (MIT) is no problem since I (Fabian
-# Sauter) am the original author of this file.
+# ~~~
+# File from: https://github.com/libcpr/cpr/blob/1.10.0/cmake/sanitizer.cmake
+# License (MIT) is no problem since I (Fabian Sauter) am the original author of this file.
+# ~~~
 
 include(CheckCXXCompilerFlag)
 include(CheckCXXSourceRuns)
