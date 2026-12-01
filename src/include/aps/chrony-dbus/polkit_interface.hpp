@@ -10,7 +10,7 @@
 
 namespace org::freedesktop
 {
-INTERFACE(DBus)  // NOLINT(altera-struct-pack-align) Can't fix since it is inside simppl
+INTERFACE(DBus)
 {
     /// Returns the connection credentials
     /// documentation at https://dbus.freedesktop.org/doc/dbus-specification.html
@@ -29,7 +29,8 @@ INTERFACE(DBus)  // NOLINT(altera-struct-pack-align) Can't fix since it is insid
 
 namespace PolicyKit1
 {
-enum class CheckAuthorizationFlags : std::uint32_t  // NOLINT(performance-enum-size) using uint32_t for compatibility with polkit d-bus interface
+// NOLINTNEXTLINE(performance-enum-size) using uint32_t for compatibility with polkit d-bus interface
+enum class CheckAuthorizationFlags : std::uint32_t
 {
     None = 0x00000000,                 ///< No flags set.
     AllowUserInteraction = 0x00000001  ///< Can obtain the authorization through authentication via authentication agent
@@ -61,7 +62,8 @@ struct Subject
 /// @note this is an interface in an interface, use the second parameter of the simppl::dbus::Stub
 /// @example simppl::dbus::Stub<org::freedesktop::PolicyKit1::Authority> polkitStub(d, "org.freedesktop.PolicyKit1",
 /// "/org/freedesktop/PolicyKit1/Authority");
-INTERFACE(Authority)  // NOLINT(altera-struct-pack-align) Can't fix since it is inside simppl
+// cppcheck-suppress syntaxError
+INTERFACE(Authority)
 {
     /// Returns the authorization result
     /// documentation at
