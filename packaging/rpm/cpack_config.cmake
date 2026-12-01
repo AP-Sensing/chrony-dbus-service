@@ -38,6 +38,9 @@ if(COMMAND aps_set_rpm_defaults)
         CACHE STRING "" FORCE)
 
     aps_set_rpm_defaults()
+    set(CPACK_RPM_${COMPONENT_NAME_UPPER}_PACKAGE_PROVIDES
+        "${CPACK_RPM_${COMPONENT_NAME_UPPER}_PACKAGE_PROVIDES}, chrony-dbus-service = ${PROJECT_VERSION}"
+        CACHE STRING "" FORCE)
 else()
     set(CPACK_GENERATOR "RPM")
 
